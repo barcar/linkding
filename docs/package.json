@@ -11,9 +11,13 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.9",
-    "@astrojs/starlight": "^0.41.6",
-    "astro": "^7.3.2",
+    "@astrojs/starlight": "^0.37.7",
+    "astro": "^5.18.2",
     "sharp": "^0.35.4",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "@astrojs/sitemap": "3.7.0",
+    "unifont": "0.7.4"
   }
 }
